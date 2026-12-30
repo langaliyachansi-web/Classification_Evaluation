@@ -1,2 +1,2 @@
-# Classification_Evaluation
-Supervised classification models (Logistic Regression, Decision Tree, Random Forest) with metric evaluation, confusion matrix analysis, and hyperparameter tuning.
+# Classification & Evaluation
+Built and evaluated three supervised classification models—Logistic Regression, Decision Tree Classifier, and Random Forest Classifier—using Python and Scikit-Learn. Includes data preprocessing, confusion matrix visualization, precision/recall/F1-score comparison (classification_report), overfitting vs. underfitting diagnostics, and hyperparameter tuning (max_depth, n_estimators).
